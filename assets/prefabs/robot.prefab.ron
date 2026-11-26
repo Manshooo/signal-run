@@ -1,0 +1,67 @@
+(
+    schema_version: 2,
+    objects: {
+        // Starting position
+        "b0000000-0000-4000-8000-000000000500": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: None,
+            properties: {
+                "role": Spawn,
+            },
+        ),
+        // Shell
+        "b0000000-0000-4000-8000-000000000501": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000500"),
+            properties: {
+                "role": RobotPart,
+                "translation": (0.0, 0.58, 0.0),
+                "scale": (0.64, 0.65, 0.55),
+                "color": (1.0, 0.42, 0.035),
+            },
+        ),
+        // Feet
+        "b0000000-0000-4000-8000-000000000502": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000500"),
+            properties: {
+                "role": RobotPart,
+                "translation": (0.0, 0.11, -0.16),
+                "scale": (0.45, 0.22, 0.22),
+                "color": (0.052, 0.11, 0.17),
+            },
+        ),
+        "b0000000-0000-4000-8000-000000000503": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000500"),
+            properties: {
+                "role": RobotPart,
+                "translation": (0.0, 0.11, 0.16),
+                "scale": (0.45, 0.22, 0.22),
+                "color": (0.052, 0.11, 0.17),
+            },
+        ),
+        // Visor
+        "b0000000-0000-4000-8000-000000000504": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000500"),
+            properties: {
+                "role": RobotPart,
+                "translation": (0.02, 0.69, 0.272),
+                "scale": (0.48, 0.22, 0.06),
+                "color": (0.018, 0.033, 0.064),
+            },
+        ),
+        // Eye
+        "b0000000-0000-4000-8000-000000000505": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000500"),
+            properties: {
+                "role": RobotPart,
+                "translation": (0.13, 0.69, 0.309),
+                "scale": (0.17, 0.075, 0.023),
+                "color": (0.02, 0.74, 0.85),
+            },
+        ),
+    },
+)

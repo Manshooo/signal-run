@@ -1,0 +1,21 @@
+[package]
+name = "rgine-platformer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[dependencies]
+engine-app = { git = "https://github.com/Manshooo/rgine.git", rev = "33707947a9a4f80abaeb4649cedc16965f9086d4" }
+engine-scene = { git = "https://github.com/Manshooo/rgine.git", rev = "33707947a9a4f80abaeb4649cedc16965f9086d4", default-features = false }
+ron = "0.10"
+serde = { version = "1", features = ["derive"] }
+
+[build-dependencies]
+engine-core = { git = "https://github.com/Manshooo/rgine.git", rev = "33707947a9a4f80abaeb4649cedc16965f9086d4" }
+engine-scene = { git = "https://github.com/Manshooo/rgine.git", rev = "33707947a9a4f80abaeb4649cedc16965f9086d4" }
+ron = "0.10"
+serde = { version = "1", features = ["derive"] }
+
+[profile.dev]
+debug = "line-tables-only"

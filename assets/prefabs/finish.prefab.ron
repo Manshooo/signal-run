@@ -1,0 +1,62 @@
+(
+    schema_version: 2,
+    objects: {
+        // Finish trigger
+        "b0000000-0000-4000-8000-000000000400": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: None,
+            properties: {
+                "role": Finish,
+            },
+        ),
+        // Gate posts
+        "b0000000-0000-4000-8000-000000000401": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000400"),
+            properties: {
+                "translation": (0.0, 0.91, -0.91),
+                "scale": (0.24, 1.82, 0.24),
+                "color": (0.052, 0.11, 0.17),
+            },
+        ),
+        "b0000000-0000-4000-8000-000000000402": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000400"),
+            properties: {
+                "translation": (0.0, 0.91, 0.91),
+                "scale": (0.24, 1.82, 0.24),
+                "color": (0.052, 0.11, 0.17),
+            },
+        ),
+        // Gate post trim
+        "b0000000-0000-4000-8000-000000000403": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000400"),
+            properties: {
+                "translation": (0.0, 0.59, -0.91),
+                "scale": (0.27, 0.48, 0.27),
+                "color": (1.0, 0.42, 0.035),
+            },
+        ),
+        "b0000000-0000-4000-8000-000000000404": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000400"),
+            properties: {
+                "translation": (0.0, 0.59, 0.91),
+                "scale": (0.27, 0.48, 0.27),
+                "color": (1.0, 0.42, 0.035),
+            },
+        ),
+        // Gate light
+        "b0000000-0000-4000-8000-000000000405": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000400"),
+            properties: {
+                "role": FinishLight,
+                "translation": (0.0, 1.86, 0.0),
+                "scale": (0.38, 0.27, 2.15),
+                "color": (1.0, 0.42, 0.035),
+            },
+        ),
+    },
+)

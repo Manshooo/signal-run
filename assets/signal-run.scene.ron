@@ -1,0 +1,394 @@
+(
+    schema_version: 2,
+    objects: {
+        // Playable platforms. Translation is the center of the walkable surface.
+        "c0000000-0000-4000-8000-000000000001": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000001",
+                    root: "b0000000-0000-4000-8000-000000000100",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000100": {"translation": (0.0, 0.0, 0.0), "scale": (5.6, 1.0, 4.8)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000002": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000001",
+                    root: "b0000000-0000-4000-8000-000000000100",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000100": {"translation": (5.4, 0.75, -0.8), "scale": (3.9, 1.0, 3.8)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000003": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000001",
+                    root: "b0000000-0000-4000-8000-000000000100",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000100": {"translation": (10.7, 1.55, 1.3), "scale": (4.0, 1.0, 4.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000004": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000001",
+                    root: "b0000000-0000-4000-8000-000000000100",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000100": {"translation": (16.1, 1.15, 0.3), "scale": (5.0, 1.0, 4.8)},
+                        "b0000000-0000-4000-8000-000000000103": {"color": (0.46, 0.1, 0.83)},
+                        "b0000000-0000-4000-8000-000000000104": {"color": (0.3312, 0.072, 0.5976)},
+                        "b0000000-0000-4000-8000-000000000105": {"color": (0.3312, 0.072, 0.5976)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000005": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000001",
+                    root: "b0000000-0000-4000-8000-000000000100",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000100": {"translation": (21.7, 2.1, -1.3), "scale": (3.7, 1.0, 3.6)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000006": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000001",
+                    root: "b0000000-0000-4000-8000-000000000100",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000100": {"translation": (27.1, 2.95, 0.9), "scale": (4.1, 1.0, 4.2)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000007": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000001",
+                    root: "b0000000-0000-4000-8000-000000000100",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000100": {"translation": (33.4, 2.5, 0.0), "scale": (6.1, 1.0, 5.0)},
+                        "b0000000-0000-4000-8000-000000000103": {"color": (1.0, 0.42, 0.035)},
+                        "b0000000-0000-4000-8000-000000000104": {"color": (0.72, 0.3024, 0.0252)},
+                        "b0000000-0000-4000-8000-000000000105": {"color": (0.72, 0.3024, 0.0252)},
+                    },
+                ),
+            },
+        ),
+        // Coins
+        "c0000000-0000-4000-8000-000000000011": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000002",
+                    root: "b0000000-0000-4000-8000-000000000200",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000200": {"translation": (5.4, 1.43, -0.8)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000012": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000002",
+                    root: "b0000000-0000-4000-8000-000000000200",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000200": {"translation": (10.7, 2.23, 1.3)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000013": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000002",
+                    root: "b0000000-0000-4000-8000-000000000200",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000200": {"translation": (16.1, 1.83, 0.3)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000014": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000002",
+                    root: "b0000000-0000-4000-8000-000000000200",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000200": {"translation": (21.7, 2.78, -1.3)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000015": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000002",
+                    root: "b0000000-0000-4000-8000-000000000200",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000200": {"translation": (27.1, 3.63, 0.9)},
+                    },
+                ),
+            },
+        ),
+        // Robot spawn
+        "c0000000-0000-4000-8000-000000000020": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000005",
+                    root: "b0000000-0000-4000-8000-000000000500",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000500": {"translation": (0.0, 0.0, 0.0)},
+                    },
+                ),
+            },
+        ),
+        // Checkpoint and its beacon
+        "c0000000-0000-4000-8000-000000000021": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000003",
+                    root: "b0000000-0000-4000-8000-000000000300",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000300": {"translation": (16.1, 1.15, 0.3)},
+                    },
+                ),
+            },
+        ),
+        // Finish trigger and gate
+        "c0000000-0000-4000-8000-000000000022": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000004",
+                    root: "b0000000-0000-4000-8000-000000000400",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000400": {"translation": (34.6, 2.5, 0.0)},
+                    },
+                ),
+            },
+        ),
+        // Decorative backdrop
+        "c0000000-0000-4000-8000-000000000030": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (-13.0, -2.0, -9.0), "scale": (1.0, 2.0, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000031": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (-9.0, 1.71, -11.0), "scale": (1.0, 5.71, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000032": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (-5.0, -0.41, -13.0), "scale": (1.0, 3.59, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000033": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (-1.0, 3.3, -15.0), "scale": (1.0, 7.3, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000034": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (3.0, 1.18, -9.0), "scale": (1.0, 5.18, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000035": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (7.0, -0.94, -11.0), "scale": (1.0, 3.06, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000036": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (11.0, 2.77, -13.0), "scale": (1.0, 6.77, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000037": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (15.0, 0.65, -15.0), "scale": (1.0, 4.65, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000038": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (19.0, -1.47, -9.0), "scale": (1.0, 2.53, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000039": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (23.0, 2.24, -11.0), "scale": (1.0, 6.24, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000040": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (27.0, 0.12, -13.0), "scale": (1.0, 4.12, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000041": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (31.0, -2.0, -15.0), "scale": (1.0, 2.0, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000042": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (35.0, 1.71, -9.0), "scale": (1.0, 5.71, 1.0)},
+                    },
+                ),
+            },
+        ),
+        "c0000000-0000-4000-8000-000000000043": (
+            object_type: (name: "rgine.prefab_instance", version: 1),
+            parent: None,
+            properties: {
+                "placement": (
+                    asset: "a0000000-0000-4000-8000-000000000006",
+                    root: "b0000000-0000-4000-8000-000000000600",
+                    overrides: {
+                        "b0000000-0000-4000-8000-000000000600": {"translation": (39.0, -0.41, -11.0), "scale": (1.0, 3.59, 1.0)},
+                    },
+                ),
+            },
+        ),
+    },
+)

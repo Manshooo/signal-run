@@ -1,0 +1,31 @@
+(
+    schema_version: 2,
+    objects: {
+        // Instance Y scale controls the pillar height.
+        "b0000000-0000-4000-8000-000000000600": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: None,
+            properties: {},
+        ),
+        // Pillar
+        "b0000000-0000-4000-8000-000000000601": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000600"),
+            properties: {
+                "translation": (0.0, -0.5, 0.0),
+                "scale": (1.8, 1.0, 1.45),
+                "color": (0.0131, 0.0241, 0.0467),
+            },
+        ),
+        // Cap
+        "b0000000-0000-4000-8000-000000000602": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: Some("b0000000-0000-4000-8000-000000000600"),
+            properties: {
+                "translation": (0.0, 0.0, 0.0),
+                "scale": (1.95, 0.015, 1.55),
+                "color": (0.052, 0.11, 0.17),
+            },
+        ),
+    },
+)

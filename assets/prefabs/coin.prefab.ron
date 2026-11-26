@@ -1,0 +1,15 @@
+(
+    schema_version: 2,
+    objects: {
+        // Coin pickup and renderable.
+        "b0000000-0000-4000-8000-000000000200": (
+            object_type: (name: "signal_run.node", version: 1),
+            parent: None,
+            properties: {
+                "role": Coin,
+                "scale": (0.4, 0.4, 0.13),
+                "color": (1.0, 0.42, 0.035),
+            },
+        ),
+    },
+)
